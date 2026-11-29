@@ -133,7 +133,13 @@ To maximize impact, we will organize workshops and training events involving a b
 
 ## Case studies {#case-studies}
 
-- **Case study Finland (LUT):** [The value of CO2 point source capture for the energy-industry system transition](https://doi.org/10.1016/j.energy.2026.141587) — System-level analysis of Finland's energy-industry transition comparing CO2 point source capture from sustainable and unavoidable sources (biomass power plants, pulp and paper mills, waste incinerators, cement plants) with direct air capture as CO2 feedstock for e-fuels.
+- **Case study North Rhine-Westphalia (TU Berlin, Fraunhofer ISI, IN4climate.NRW):** [Planning a CO2 pipeline network for industry](https://resilient-project.github.io/assets/docs/poster-tub-resilient-final-event.pdf) — How a CO2 pipeline network should connect NRW's steel, refinery and cement sites to North Sea storage by 2045, and how much CO2 from southern Germany transits through NRW. [Code](https://github.com/resilient-project/nrw-study).
+
+- **Case study Baden-Württemberg (TransnetBW):** [Pathways for carbon management in the cement industry](https://resilient-project.github.io/assets/docs/poster-transnetbw-resilient-final-event.pdf) — Sector-coupled analysis of which combination of electrolytic oxygen, CO2 networks and flexible grinding supports least-cost cement decarbonisation in a climate-neutral energy system.
+
+- **Case study Finland (LUT):** [The value of CO2 point source capture for the energy-industry system transition](https://resilient-project.github.io/assets/docs/poster-lut-co2-resilient-final-event.pdf) — System-level analysis of Finland's energy-industry transition comparing CO2 point source capture from sustainable and unavoidable sources (biomass power plants, pulp and paper mills, waste incinerators, cement plants) with direct air capture as CO2 feedstock for e-fuels.
+
+- **Case study France (EDF R&D, University of Pisa):** [Optimising a large-scale European power network](https://resilient-project.github.io/assets/docs/poster-edf-resilient-final-event.pdf) — A PyPSA model of the European power system, solved with SMS++ under hundreds of renewable and demand scenarios to assess system performance under uncertainty.
 
 ## Code contributions to PyPSA and PyPSA-Eur {#code-contributions}
 
